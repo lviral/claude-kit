@@ -9,7 +9,7 @@ qué usa el proyecto (Next.js, .NET, Node, Supabase, etc.) y adapta el audit.
 Desde la raíz del proyecto:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/TU_USUARIO/claude-kit/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/lviral/claude-kit/main/install.sh | bash
 ```
 
 Eso crea `.claude/commands/` con los 5 comandos. Los que ya existan no se
@@ -19,7 +19,7 @@ al reinstalar.
 Alternativa sin script:
 
 ```bash
-git clone https://github.com/TU_USUARIO/claude-kit /tmp/claude-kit \
+git clone https://github.com/lviral/claude-kit /tmp/claude-kit \
   && mkdir -p .claude/commands \
   && cp -n /tmp/claude-kit/commands/*.md .claude/commands/
 ```

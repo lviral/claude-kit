@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # claude-kit installer
 # Uso (desde la raíz de cualquier proyecto):
-#   curl -fsSL https://raw.githubusercontent.com/TU_USUARIO/claude-kit/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/lviral/claude-kit/main/install.sh | bash
 #
 # Descarga los slash commands a .claude/commands/ del proyecto actual.
 # Si un comando ya existe, NO lo sobreescribe (para no pisar personalizaciones).
@@ -9,7 +9,7 @@
 set -euo pipefail
 
 # ⚠️ Cambiá esto por tu usuario/repo de GitHub
-REPO="TU_USUARIO/claude-kit"
+REPO="lviral/claude-kit"
 BRANCH="main"
 BASE_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/commands"
 
